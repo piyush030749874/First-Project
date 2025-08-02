@@ -1,0 +1,56 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+.logo{
+    margin:10px
+}
+nav{
+    margin-top: 0px;
+    padding:0px 20px ;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    position:fixed;
+    background-color: black;
+    color:white;
+    backdrop-filter: blur(5px);
+    align-items: center;
+    font-size: 20px;
+}
+ul{
+    list-style: none;
+    gap:30px;
+    display: flex;
+}
+ul li{
+    text-decoration: none;
+}
+
+.button button{
+    padding: 4px 6px;
+    border-radius: 10px;
+}
+.hero{
+    display:flex;
+    align-items: center;
+    padding: 20px;
+}
+.left, .right{
+    width:50%;
+    padding:30px
+}
+
+.left h2{
+    font-size: 50px;
+}
+
+.left p{
+    font-size: 20px;
+}
+
+.right img{
+    width: 100%;
+    object-fit: contain;
+}
